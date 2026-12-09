@@ -24,9 +24,6 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Install Copilot CLI
-        run: npm install -g @github/copilot
-
       - name: Collect recent changes
         id: changes
         run: |
@@ -65,10 +62,9 @@ jobs:
             - Focus on user-visible or important technical changes
             - Keep the tone clear and professional
             - Do not invent features that are not supported by the commits/diff
-          model: gpt-4.1
-          provider: copilot
-        env:
-          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_PAT }}
+          model: openai/gpt-4o
+          # or try: openai/gpt-4.1 , microsoft/Phi-4 , etc.
+          max-tokens: 800
 
       - name: Update README.md
         run: |
