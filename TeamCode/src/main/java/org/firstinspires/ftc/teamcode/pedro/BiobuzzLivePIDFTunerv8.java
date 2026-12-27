@@ -12,8 +12,8 @@ import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.qualcomm.robotcore.hardware.PIDFCoefficients;
 import com.qualcomm.robotcore.hardware.VoltageSensor;
 
-@TeleOp(name = "BioBuzz Live PIDF Tunerv7", group = "StarterBot")
-public class BiobuzzLivePIDFTunerv7 extends OpMode {
+@TeleOp(name = "BioBuzz Live PIDF Tunerv8", group = "StarterBot")
+public class BiobuzzLivePIDFTunerv8 extends OpMode {
 
     private Follower follower;
     private DcMotorEx launcher;
@@ -107,7 +107,7 @@ public class BiobuzzLivePIDFTunerv7 extends OpMode {
             windmillCR = null;
         }
 
-        telemetry.addLine("=== BioBuzz Live PIDF Tunerv7 ===");
+        telemetry.addLine("=== BioBuzz Live PIDF Tunerv8 ===");
         telemetry.addLine("Right Trigger = Shooter → Windmill → Intake");
         telemetry.update();
     }
